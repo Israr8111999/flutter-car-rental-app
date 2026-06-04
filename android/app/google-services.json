@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "852705199479",
+    "project_id": "car-rental-system-23924",
+    "storage_bucket": "car-rental-system-23924.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:852705199479:android:89b65848a651d7665ccd72",
+        "android_client_info": {
+          "package_name": "com.example.car_rental_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqO1BC_DEKt9V6iWADL-p9P-5TTb_JVL0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
